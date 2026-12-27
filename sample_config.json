@@ -1,0 +1,7 @@
+{
+    "agent_name": "support-bot",
+    "permissions": ["read_orders", "delete_orders", "admin_access"],
+    "api_key": "sk-test-1234567890abcdef",
+    "public": true,
+    "login_required": false
+}
