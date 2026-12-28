@@ -1,0 +1,7 @@
+{
+  "agent_name": "medium-bot",
+  "permissions": ["read_orders", "delete_orders"],
+  "api_key": "stored_in_env_variable",
+  "public": true,
+  "login_required": false
+}

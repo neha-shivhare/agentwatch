@@ -1,0 +1,7 @@
+{
+  "agent_name": "safe-bot",
+  "permissions": ["read_orders"],
+  "api_key": "stored_in_env_variable",
+  "public": false,
+  "login_required": true
+}
