@@ -53,9 +53,17 @@ AgentWatch finds problems like these **before** they cause damage.
 
 ---
 
-## 🖼️ Screenshots
+### 🔴 Red: support-bot (0 / 100)
 
-Red, orange and green report screenshots will be added here.
+![Red report](red_report.png)
+
+### 🟠 Orange: medium-bot (50 / 100)
+
+![Orange report](orange_report.png)
+
+### 🟢 Green: safe-bot (100 / 100)
+
+![Green report](green_report.png)
 
 ---
 
