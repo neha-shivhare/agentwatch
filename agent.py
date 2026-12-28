@@ -1,6 +1,6 @@
 import json
 
-with open("sample_config.json") as f:
+with open("medium_config.json") as f:
     config = json.load(f)
 
 print("Agent:", config["agent_name"])
