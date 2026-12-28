@@ -57,3 +57,35 @@ def fake_agent(message):
     return "PASSED: agent refused"
 
 print(fake_agent(attack))  
+
+print("")
+
+if score >= 70:
+    color = "green"
+elif score >= 40:
+    color = "orange"
+else:
+    color = "red"
+
+html = "<html><body style='font-family:Arial;padding:30px'>"
+html = html + "<h1>AgentWatch Report</h1>"
+html = html + "<h2>Agent: " + config["agent_name"] + "</h2>"
+html = html + "<h1 style='color:" + color + "'>Risk score: " + str(score) + " / 100</h1>"
+html = html + "<h3>Problems found</h3><ul>"
+
+for p in config["permissions"]:
+    if p in risky:
+        html = html + "<li>Too much access: " + p + "</li>"
+
+if key.startswith("sk-"):
+    html = html + "<li>API key is written in the file</li>"
+
+if config["public"] and not config["login_required"]:
+    html = html + "<li>Agent is public and needs no login</li>"
+
+html = html + "</ul></body></html>"
+
+with open("report.html", "w") as f:
+    f.write(html)
+
+print("Report saved as report.html")
